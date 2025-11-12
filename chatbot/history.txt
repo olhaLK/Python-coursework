@@ -1,0 +1,14 @@
+{"ts": "2025-11-12 14:59:09", "role": "bot", "text": "Hi! I'm your ChatBot.\nType 'help' to see the list of commands, or just say 'hello'."}
+{"ts": "2025-11-12 14:59:34", "role": "bot", "text": "Okay, I'll call you Me."}
+{"ts": "2025-11-12 15:01:02", "role": "user", "text": "help"}
+{"ts": "2025-11-12 15:01:02", "role": "bot", "text": "I can answer simple commands.\nTry:\n- hello / hi / hey\n- time, date, now\n- echo <text>, reverse <text>, upper/lower/title <text>\n- calc <expr> (e.g., calc 2+3*4, calc (10-3)/7)\n- choose a | b | c ; choosew a:2 | b:5 | c:1\n- pick 2 from a, b, c, d\n- flip, flip 5 ; roll d6 ; roll 2d6+3\n- note add <text> / note list / note clear\n- uuid [n] ; pass [len] [--digits] [--symbols]\n- joke ; lorem words 20 ; lorem sentences 2\n- b64 encode/dec, url encode/dec, hash md5|sha1|sha256 <text>\n- json pretty <json> ; json min <json>\n- regex /pattern/ on <text>\n- sort a, c, b ; unique a, a, b\n- stats 1,2,3,4 ; week\n- convert 12 km to mi ; convert 100 f to c\n"}
+
+{"ts": "2025-11-12 15:02:28", "role": "bot", "text": "Okay, I'll call you Olya."}
+{"ts": "2025-11-12 15:02:33", "role": "user", "text": "hi"}
+{"ts": "2025-11-12 15:02:33", "role": "bot", "text": "Hello, Olya! How can I help you today?"}
+{"ts": "2025-11-12 15:04:25", "role": "user", "text": "joke"}
+{"ts": "2025-11-12 15:04:25", "role": "bot", "text": "There are 10 kinds of people: those who understand binary and those who don’t."}
+{"ts": "2025-11-12 15:04:43", "role": "user", "text": "date"}
+{"ts": "2025-11-12 15:04:43", "role": "bot", "text": "Today is 2025-11-12 (time 15:04:43)."}
+{"ts": "2025-11-12 15:08:54", "role": "user", "text": "joke"}
+{"ts": "2025-11-12 15:08:54", "role": "bot", "text": "There are 10 kinds of people: those who understand binary and those who don’t."}
